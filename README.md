@@ -1,16 +1,16 @@
-<h1 data-importer="text" align="left">Hey 👋 What's up?</h1>
+<h1 data-importer="text" align="left">Hello,friends</h1>
 
 ###
 
-<p data-importer="text" align="left">My name is ... and I'm a ..., from ....</p>
+<p data-importer="text" align="left">My name is Dida Bahrul Ulum and I'm a Madiun State Polytechnic student, from Magetan</p>
 
 ###
 
-<h2 data-importer="text" align="left">About me</h2>
+<h2 data-importer="text" align="left">My name is Dida Bahrul Ulum. I’m a student from Magetan. I study Information Technology at Politeknik Negeri Madiun</h2>
 
 ###
 
-<p data-importer="text" align="left">✨ Creating bugs since ...<br>📚 I'm currently learning ...<br>🎯 Goals: ...<br>🎲 Fun fact: ...</p>
+<p data-importer="text" align="left">✨My fun facts are that I love playing games, scrolling through TikTok, and watching footbal: ...</p>
 
 ###
 
